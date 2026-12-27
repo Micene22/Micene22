@@ -6,12 +6,27 @@
 
 Stato: beta su invito, circa 40 utenti, non ancora sugli store · Anno: 2026 · Il codice è privato: questa pagina racconta il progetto.
 
-| Oggi | Fine seduta |
+## L'app per chi si allena
+| Oggi | Obiettivo di oggi |
 |:---:|:---:|
-| <img src="../img/plvs-oggi.png" width="300" alt="Schermata Oggi: seduta del giorno, settimana e prossimo pasto"> | <img src="../img/plvs-fine-seduta.png" width="300" alt="Schermata di fine seduta: kg sollevati, confronto e nuovo record"> |
-| La seduta del giorno, la settimana e il prossimo pasto | Kg sollevati, confronto con le volte precedenti e record |
+| <img src="../img/plvs-oggi.png" width="300" alt="Schermata Oggi: prossima seduta, settimana e prossimo pasto"> | <img src="../img/plvs-obiettivo.png" width="300" alt="Esercizio con l'obiettivo del giorno in grande e il massimale stimato in piccolo"> |
+| La prossima seduta, la settimana e il prossimo pasto | Quanto sollevare, senza confonderlo con il massimale stimato |
 
-*Schermate con dati inventati. Il riquadro vuoto copre le immagini degli esercizi, che sono di terzi.*
+| Fine seduta | Dieta del giorno |
+|:---:|:---:|
+| <img src="../img/plvs-fine-seduta.png" width="300" alt="Fine seduta: kg sollevati, confronto e nuovo record"> | <img src="../img/plvs-dieta.png" width="300" alt="Dieta del giorno: calorie, macronutrienti e pasti"> |
+| Kg sollevati, confronto con le volte precedenti e record | Calorie, macro e pasti da spuntare |
+
+## Il gestionale per i professionisti
+<img src="../img/plvs-studio-oggi.png" width="800" alt="Studio: elenco dei clienti che hanno bisogno di attenzione oggi">
+
+*Chi ha bisogno di attenzione oggi.*
+
+<img src="../img/plvs-cartella-nutrizione.png" width="800" alt="Cartella di un cliente, vista Nutrizione, con misure e progressi">
+
+*La cartella del cliente, vista Nutrizione.*
+
+Le schermate sono vere, con persone e dati inventati.
 
 ## Il problema
 Chi si allena spesso tiene la scheda in un PDF, la dieta in un altro file e i carichi nelle note. Chi lo segue lavora con strumenti separati. PLVS VLTRA mette tutto in un posto solo e usa l'AI per creare e importare i piani.
