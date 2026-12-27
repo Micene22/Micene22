@@ -4,6 +4,8 @@
 
 Stato: in sviluppo attivo · Anno: 2026 · Il codice è privato: questa pagina racconta il progetto.
 
+**[Scarica ATS Breaker per Windows](https://micene22.github.io/ats-breaker/)** · versione di prova gratuita, con [licenza d'uso](https://micene22.github.io/ats-breaker/LICENZA.txt).
+
 <img src="../img/ats-ufficio.png" width="800" alt="L'ufficio 3D di ATS Breaker: ogni agente ha la sua postazione">
 
 *L'interfaccia è un ufficio in 3D: ogni agente ha una postazione e un compito.*
