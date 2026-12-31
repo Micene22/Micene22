@@ -4,7 +4,7 @@
 
 **App web e Android di allenamento e alimentazione con AI, con un gestionale per personal trainer e nutrizionisti.**
 
-Stato: beta su invito, circa 40 utenti, non ancora sugli store · Anno: 2026 · Il codice è privato: questa pagina racconta il progetto.
+Stato: beta, circa 40 utenti, non ancora sugli store · Anno: 2026 · Il codice è privato: questa pagina racconta il progetto.
 
 ## L'app per chi si allena
 | Oggi | Obiettivo di oggi |
